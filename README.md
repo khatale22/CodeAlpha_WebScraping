@@ -52,8 +52,3 @@ The project focuses on scraping book information from [Books to Scrape](https://
 3. Run all cells in sequence.
 4. The scraped book data will be saved as `books_data.csv`.
 
-## 👩‍💻 Author
-
-**Vaishnavi Khatale**
-
-CodeAlpha Data Analytics Intern
